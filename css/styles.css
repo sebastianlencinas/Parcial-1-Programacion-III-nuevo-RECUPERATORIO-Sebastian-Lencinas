@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/***************************************/
+/***************************************/
+
+.navbar
+{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 5px;
+    justify-content: space-evenly;
+    align-items: center;
+    text-align: center;
+    padding: 5px 20px;
+    background-color: rgb(40, 167, 69);
+    color: white;
+
+}
+
+#buscar
+{
+    display: block;
+    height: 2em;
+    margin: 1em 3em ;
+}
+
+/***************************************/
+/***************************************/
+
+.productos {
+  padding: 20px;
+}
+
+.subtitulo {
+    text-align: center;
+}
+
+#cardFrutas {
+  
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card-fruta {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  width: 200px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-fruta img {
+  width: 130px;
+  border-radius: 5px;
+  height: 115px;
+}
+
+.card-fruta h3 {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.card-fruta p {
+  font-size: 1rem;
+  color: #333;
+}
+
+.card-fruta button {
+  background-color: rgb(40, 167, 69);
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/***************************************/
+/***************************************/
+
+.carrito
+{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    background-color: #b8b8b82d;
+}
+
+.total
+{
+    padding-top: 10px;
+}
+
